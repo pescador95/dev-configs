@@ -24,6 +24,9 @@
         "debug.stepOver": [
           "F8"
         ],
+        "debug.viewBreakpoints": [
+          "Ctrl+Shift+F8"
+        ],
         "find.showUsages": [
           "Ctrl+Shift+G"
         ],
