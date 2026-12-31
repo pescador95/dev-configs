@@ -38,6 +38,9 @@
           "Ctrl+Shift+I"
         ],
         "navigate.nextError": [],
+        "toolwindow.find": [
+          "Ctrl+Shift+L"
+        ],
         "toolwindow.maximize": [
           "Ctrl+M"
         ]
