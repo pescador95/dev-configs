@@ -3,6 +3,9 @@
     "custom.pescador95": {
       "name": "pescador95",
       "overrides": {
+        "agents.review.keepFile": [
+          "Alt+Shift+Y"
+        ],
         "code.optimizeImports": [
           "Alt+Shift+F"
         ],
