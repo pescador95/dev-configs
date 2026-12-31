@@ -1,0 +1,10 @@
+{
+  "appearance": {
+    "accent": "#3871e1",
+    "differentToolWindowBackground": false,
+    "locale": "pt",
+    "theme": "dark",
+    "uiFontFamily": "JetBrains Mono",
+    "useCustomFont": true
+  }
+}

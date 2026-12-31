@@ -1,0 +1,45 @@
+{
+  "customKeymaps": {
+    "custom.pescador95": {
+      "name": "pescador95",
+      "overrides": {
+        "code.optimizeImports": [
+          "Alt+Shift+F"
+        ],
+        "code.reformat": [
+          "Ctrl+Shift+F"
+        ],
+        "debug.evaluate": [
+          "Alt+F8"
+        ],
+        "debug.resume": [
+          "F9"
+        ],
+        "debug.stepInto": [
+          "F7"
+        ],
+        "debug.stepOver": [
+          "F8"
+        ],
+        "find.showUsages": [
+          "Ctrl+Shift+G"
+        ],
+        "navigate.declaration": [
+          "Alt+Enter"
+        ],
+        "navigate.implementation": [
+          "Ctrl+Enter",
+          "Ctrl+Shift+I"
+        ],
+        "navigate.nextError": [],
+        "toolwindow.maximize": [
+          "Ctrl+M"
+        ]
+      },
+      "parent": "vscode-windows"
+    }
+  },
+  "keymap": {
+    "windows": "custom.pescador95"
+  }
+}
