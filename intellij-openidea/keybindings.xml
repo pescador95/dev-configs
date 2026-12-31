@@ -1,0 +1,56 @@
+<keymap version="1" name="pescador95" parent="VSCode">
+  <action id="CompileProject">
+    <keyboard-shortcut first-keystroke="ctrl b" />
+  </action>
+  <action id="ContinueDebugTerminal" />
+  <action id="ContinueFocusInput" />
+  <action id="EvaluateExpression">
+    <keyboard-shortcut first-keystroke="alt f8" />
+  </action>
+  <action id="FindInPath">
+    <keyboard-shortcut first-keystroke="shift alt f" />
+  </action>
+  <action id="FindSelectionInPath">
+    <keyboard-shortcut first-keystroke="shift alt f" />
+  </action>
+  <action id="ForceStepOver">
+    <keyboard-shortcut first-keystroke="shift alt f8" />
+  </action>
+  <action id="GotoDeclaration">
+    <keyboard-shortcut first-keystroke="alt enter" />
+  </action>
+  <action id="GotoImplementation">
+    <keyboard-shortcut first-keystroke="ctrl enter" />
+    <keyboard-shortcut first-keystroke="shift ctrl i" />
+  </action>
+  <action id="GotoNextError" />
+  <action id="GotoNextFailedTest" />
+  <action id="JsonJacksonReformatAction">
+    <keyboard-shortcut first-keystroke="shift ctrl f" />
+  </action>
+  <action id="MaximizeToolWindow">
+    <keyboard-shortcut first-keystroke="ctrl m" />
+  </action>
+  <action id="OptimizeImports">
+    <keyboard-shortcut first-keystroke="shift alt f" />
+  </action>
+  <action id="ReformatCode">
+    <keyboard-shortcut first-keystroke="shift ctrl f" />
+  </action>
+  <action id="Resume">
+    <keyboard-shortcut first-keystroke="f9" />
+  </action>
+  <action id="ShowCallHierarchy">
+    <keyboard-shortcut first-keystroke="shift ctrl h" />
+  </action>
+  <action id="ShowUsages">
+    <keyboard-shortcut first-keystroke="shift ctrl g" />
+  </action>
+  <action id="StepInto">
+    <keyboard-shortcut first-keystroke="f7" />
+  </action>
+  <action id="StepOver">
+    <keyboard-shortcut first-keystroke="f8" />
+  </action>
+  <action id="ToggleAuxiliaryBar" />
+</keymap>
