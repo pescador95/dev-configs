@@ -3,6 +3,9 @@
     "custom.pescador95": {
       "name": "pescador95",
       "overrides": {
+        "agents.review.keepFile": [
+          "Alt+Shift+Y"
+        ],
         "code.optimizeImports": [
           "Alt+Shift+F"
         ],
@@ -21,6 +24,9 @@
         "debug.stepOver": [
           "F8"
         ],
+        "debug.viewBreakpoints": [
+          "Ctrl+Shift+F8"
+        ],
         "find.showUsages": [
           "Ctrl+Shift+G"
         ],
@@ -32,6 +38,9 @@
           "Ctrl+Shift+I"
         ],
         "navigate.nextError": [],
+        "toolwindow.find": [
+          "Ctrl+Shift+L"
+        ],
         "toolwindow.maximize": [
           "Ctrl+M"
         ]
